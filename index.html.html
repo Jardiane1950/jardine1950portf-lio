@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Pessoal</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* Estilos gerais da página */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f3e9f3;
+            color: #333;
+            scroll-behavior: smooth;
+        }
+
+        /* Estilos do menu de navegação */
+        .menu-navegacao {
+            background-color: #5c007a;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        .menu-navegacao a {
+            color: #f0e6f7;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: color 0.3s ease;
+        }
+
+        .menu-navegacao a:hover {
+            color: #d1b4d7;
+        }
+
+        /* Estilos das seções do portfólio */
+        .secao {
+            padding: 60px 20px;
+            max-width: 800px;
+            margin: 40px auto;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .secao h2 {
+            color: #8a2be2;
+            border-bottom: 2px solid #8a2be2;
+            padding-bottom: 10px;
+        }
+
+        /* Estilos da seção "Sobre Mim" */
+        #sobre-mim img {
+            display: block;
+            margin: 0 auto 20px;
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 4px solid #8a2be2;
+        }
+
+        /* Estilos do formulário de contato */
+        #contato form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        #contato label {
+            font-weight: bold;
+            color: #5c007a;
+        }
+
+        #contato input,
+        #contato textarea {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            width: 100%;
+            box-sizing: border-box;
+            /* Adiciona a cor do texto digitado */
+            color: #00ff00; /* Verde fluorescente */
+        }
+
+        #contato button {
+            background-color: #8a2be2;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        #contato button:hover {
+            background-color: #5c007a;
+        }
+
+        /* Estilos dos ícones de redes sociais */
+        .redes-sociais {
+            margin-top: 20px;
+            text-align: center;
+        }
+        
+        .redes-sociais a {
+            font-size: 2.5em; /* Aumenta o tamanho dos ícones */
+            color: #8a2be2; /* Cor roxa para os ícones */
+            margin: 0 15px; /* Espaço entre os ícones */
+            transition: color 0.3s ease;
+        }
+        
+        .redes-sociais a:hover {
+            color: #5c007a; /* Cor mais escura ao passar o mouse */
+        }
+    </style>
+</head>
+<body>
+
+
+    <nav class="menu-navegacao">
+        <a href="#sobre-mim">Sobre Mim</a>
+        <a href="#formacao">Formação</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <section id="sobre-mim" class="secao">
+        <h2>Sobre Mim</h2>
+        <img src="./img/Imagemjardiane.jpg" alt="Foto de Jardiane">
+        <p>Olá,sou uma estudante de Engenharia de Software impulsionada por uma profunda
+        <p> paixão pela tecnologia e seus desafios. Estou sempre em busca de aprender e explorar novas soluções.
+        <p>Minha jornada profissional está apenas começando, mas meu compromisso com o crescimento e a inovação é inabalável.</p>
+    </section>
+
+    <section id="formacao" class="secao">
+        <h2>Formação e Idiomas</h2>
+        <h3>Formação Educacional</h3>
+        <p>Atualmente sou graduanda em Engenharia de Software .</p>
+        <h3>Idiomas</h3>
+        <li>Português: Nativo(a)</li>
+        <li>Inglês: Nível Intermediário.</li>
+    </section>
+<section id="portfolio" class="secao">
+    <h2>Portfólio</h2>
+        <p>Aqui está o meu primeiro projeto, demonstrando a aplicação das minhas habilidades.</p>
+    <div>
+        <h3>Projeto de Exemplo</h3>
+        <p>Este é um projeto que desenvolvi para me apresentar a vocês. Acesse o código no meu GitHub ou acessar o site aqui.</p>
+        
+        <a href="https://www.webnode.com/pt/" target="_blank">Ver Site Online</a>
+        <br>
+        <a href="https://github.com/Jardiane1950/jardine1950portf-lio.git" target="_blank">Ver Código no GitHub</a>
+    </div>
+
+    <section id="contato" class="secao">
+        <h2>Contato</h2>
+    
+        <form action="#" method="post">
+            <label for="nome">Seu nome:</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="email">Seu E-mail:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" rows="5" maxlength="380" required></textarea>
+
+            <button type="submit">Enviar Mensagem</button>
+        </form>
+  
+        
+        <p>Outras formas de interações:</p>
+        <div class="redes-sociais">
+   <a href="https://www.linkedin.com/in/maria-jardiane-a3501a16a/" target="_blank" aria-label="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/Jardiane1950?tab=projects" target="_blank">
+                <i class="fab fa-github"></i>
+            </a>
+<a href="https://www.instagram.com/mary_alves1950/" target="_blank" aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+        
+        </div>
+    </section>
+</body>
+</html>
